@@ -1,0 +1,8 @@
+import seaborn as sns
+import matplotlib.pyplot as plt
+iris=sns.load_dataset("iris")
+sns.kdeplot(iris["petal_length"],shade=True)
+plt.title("KDE plot of petal Length")
+plt.xlabel("petal length (cm)")
+plt.ylabel("density")
+plt.show()
