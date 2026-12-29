@@ -1,0 +1,6 @@
+from matplotlib import pyplot
+from pandas import read_csv
+path = r"diabetes.csv"
+data=read_csv(path)
+data.hist()
+pyplot.show()
